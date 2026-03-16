@@ -27,6 +27,6 @@ class ProductDetailView(DetailView):
     model = Product
     template_name = "crud/product_detail.html"
 
-class ProductDeletelView(DeletelView):
+class ProductDeleteView(DeleteView):
     model = Product
     success_url = reverse_lazy('list')    
